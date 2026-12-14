@@ -53,3 +53,5 @@ C:\Users\nelso\source\repos\ProyectoM_1\ProyectoM_1\bin\Debug\net10.0-windows\ru
 C:\Users\nelso\source\repos\ProyectoM_1\ProyectoM_1\obj\Debug\net10.0-windows\Proyecto.695CB38A.Up2Date
 C:\Users\nelso\source\repos\ProyectoM_1\ProyectoM_1\obj\Debug\net10.0-windows\ProyectoJonathanDiaz_1.InicioSesion.resources
 C:\Users\nelso\source\repos\ProyectoM_1\ProyectoM_1\obj\Debug\net10.0-windows\ProyectoM_1.InterfazCliente.resources
+C:\Users\nelso\source\repos\ProyectoM_1\ProyectoM_1\bin\Debug\net10.0-windows\ProyectoJonathanDiaz_1.runtimeconfig.dev.json
+C:\Users\nelso\source\repos\ProyectoM_1\ProyectoM_1\obj\Debug\net10.0-windows\ProyectoJonathanDiaz_1.sourcelink.json

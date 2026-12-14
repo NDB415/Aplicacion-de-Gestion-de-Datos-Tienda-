@@ -59,3 +59,6 @@ C:\Users\nelso\source\repos\ProyectoM_1\ProyectoM_1.Servidor\bin\Debug\net10.0-w
 C:\Users\nelso\source\repos\ProyectoM_1\ProyectoM_1.Servidor\obj\Debug\net10.0-windows\ProyectoM_1.Servidor.FormServidor.resources
 C:\Users\nelso\source\repos\ProyectoM_1\ProyectoM_1.Servidor\obj\Debug\net10.0-windows\ProyectoM_1.Servidor.FormInicio.resources
 C:\Users\nelso\source\repos\ProyectoM_1\ProyectoM_1.Servidor\bin\Debug\net10.0-windows\ProyectoM_1.Servidor.dll.config
+C:\Users\nelso\source\repos\ProyectoM_1\ProyectoM_1.Servidor\bin\Debug\net10.0-windows\ProyectoJonathanDiaz_1.runtimeconfig.dev.json
+C:\Users\nelso\source\repos\ProyectoM_1\ProyectoM_1.Servidor\bin\Debug\net10.0-windows\ProyectoM_1.Servidor.runtimeconfig.dev.json
+C:\Users\nelso\source\repos\ProyectoM_1\ProyectoM_1.Servidor\obj\Debug\net10.0-windows\ProyectoM_1.Servidor.sourcelink.json
