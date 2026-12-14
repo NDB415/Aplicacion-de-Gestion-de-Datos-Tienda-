@@ -1,0 +1,16 @@
+C:\Users\nelso\source\repos\ProyectoM_1\ProyectoM_1\obj\Debug\net10.0-windows\ProyectoM_1.csproj.GenerateResource.cache
+C:\Users\nelso\source\repos\ProyectoM_1\ProyectoM_1\obj\Debug\net10.0-windows\ProyectoM_1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nelso\source\repos\ProyectoM_1\ProyectoM_1\obj\Debug\net10.0-windows\ProyectoM_1.AssemblyInfoInputs.cache
+C:\Users\nelso\source\repos\ProyectoM_1\ProyectoM_1\obj\Debug\net10.0-windows\ProyectoM_1.AssemblyInfo.cs
+C:\Users\nelso\source\repos\ProyectoM_1\ProyectoM_1\obj\Debug\net10.0-windows\ProyectoM_1.csproj.CoreCompileInputs.cache
+C:\Users\nelso\source\repos\ProyectoM_1\ProyectoM_1\bin\Debug\net10.0-windows\ProyectoM_1.exe
+C:\Users\nelso\source\repos\ProyectoM_1\ProyectoM_1\bin\Debug\net10.0-windows\ProyectoM_1.deps.json
+C:\Users\nelso\source\repos\ProyectoM_1\ProyectoM_1\bin\Debug\net10.0-windows\ProyectoM_1.runtimeconfig.json
+C:\Users\nelso\source\repos\ProyectoM_1\ProyectoM_1\bin\Debug\net10.0-windows\ProyectoM_1.dll
+C:\Users\nelso\source\repos\ProyectoM_1\ProyectoM_1\bin\Debug\net10.0-windows\ProyectoM_1.pdb
+C:\Users\nelso\source\repos\ProyectoM_1\ProyectoM_1\obj\Debug\net10.0-windows\ProyectoM_1.dll
+C:\Users\nelso\source\repos\ProyectoM_1\ProyectoM_1\obj\Debug\net10.0-windows\refint\ProyectoM_1.dll
+C:\Users\nelso\source\repos\ProyectoM_1\ProyectoM_1\obj\Debug\net10.0-windows\ProyectoM_1.pdb
+C:\Users\nelso\source\repos\ProyectoM_1\ProyectoM_1\obj\Debug\net10.0-windows\ProyectoM_1.genruntimeconfig.cache
+C:\Users\nelso\source\repos\ProyectoM_1\ProyectoM_1\obj\Debug\net10.0-windows\ref\ProyectoM_1.dll
+C:\Users\nelso\source\repos\ProyectoM_1\ProyectoM_1\obj\Debug\net10.0-windows\ProyectoM_1.Interfaz.resources

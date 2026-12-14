@@ -1,0 +1,162 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nelso\\source\\repos\\ProyectoM_1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F31EB1B1-8330-4AA6-AAE9-469AC5691DF6}|ProyectoM_1.Servidor\\ProyectoM_1.Servidor.csproj|c:\\users\\nelso\\source\\repos\\proyectom_1\\proyectom_1.servidor\\clases\\vendedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F31EB1B1-8330-4AA6-AAE9-469AC5691DF6}|ProyectoM_1.Servidor\\ProyectoM_1.Servidor.csproj|solutionrelative:proyectom_1.servidor\\clases\\vendedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F31EB1B1-8330-4AA6-AAE9-469AC5691DF6}|ProyectoM_1.Servidor\\ProyectoM_1.Servidor.csproj|c:\\users\\nelso\\source\\repos\\proyectom_1\\proyectom_1.servidor\\clases\\vehiculoxsucursal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F31EB1B1-8330-4AA6-AAE9-469AC5691DF6}|ProyectoM_1.Servidor\\ProyectoM_1.Servidor.csproj|solutionrelative:proyectom_1.servidor\\clases\\vehiculoxsucursal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F31EB1B1-8330-4AA6-AAE9-469AC5691DF6}|ProyectoM_1.Servidor\\ProyectoM_1.Servidor.csproj|c:\\users\\nelso\\source\\repos\\proyectom_1\\proyectom_1.servidor\\clases\\vehiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F31EB1B1-8330-4AA6-AAE9-469AC5691DF6}|ProyectoM_1.Servidor\\ProyectoM_1.Servidor.csproj|solutionrelative:proyectom_1.servidor\\clases\\vehiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F31EB1B1-8330-4AA6-AAE9-469AC5691DF6}|ProyectoM_1.Servidor\\ProyectoM_1.Servidor.csproj|c:\\users\\nelso\\source\\repos\\proyectom_1\\proyectom_1.servidor\\clases\\sucursal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F31EB1B1-8330-4AA6-AAE9-469AC5691DF6}|ProyectoM_1.Servidor\\ProyectoM_1.Servidor.csproj|solutionrelative:proyectom_1.servidor\\clases\\sucursal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F31EB1B1-8330-4AA6-AAE9-469AC5691DF6}|ProyectoM_1.Servidor\\ProyectoM_1.Servidor.csproj|c:\\users\\nelso\\source\\repos\\proyectom_1\\proyectom_1.servidor\\clases\\protocolo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F31EB1B1-8330-4AA6-AAE9-469AC5691DF6}|ProyectoM_1.Servidor\\ProyectoM_1.Servidor.csproj|solutionrelative:proyectom_1.servidor\\clases\\protocolo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F31EB1B1-8330-4AA6-AAE9-469AC5691DF6}|ProyectoM_1.Servidor\\ProyectoM_1.Servidor.csproj|c:\\users\\nelso\\source\\repos\\proyectom_1\\proyectom_1.servidor\\clases\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F31EB1B1-8330-4AA6-AAE9-469AC5691DF6}|ProyectoM_1.Servidor\\ProyectoM_1.Servidor.csproj|solutionrelative:proyectom_1.servidor\\clases\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:16:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:18:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:19:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:20:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{809f6ff3-8092-454a-8003-6d4091f9b5bb}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:14:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:17:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Vendedor.cs",
+              "DocumentMoniker": "C:\\Users\\nelso\\source\\repos\\ProyectoM_1\\ProyectoM_1.Servidor\\Clases\\Vendedor.cs",
+              "RelativeDocumentMoniker": "ProyectoM_1.Servidor\\Clases\\Vendedor.cs",
+              "ToolTip": "C:\\Users\\nelso\\source\\repos\\ProyectoM_1\\ProyectoM_1.Servidor\\Clases\\Vendedor.cs",
+              "RelativeToolTip": "ProyectoM_1.Servidor\\Clases\\Vendedor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T03:10:42.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "VehiculoXSucursal.cs",
+              "DocumentMoniker": "C:\\Users\\nelso\\source\\repos\\ProyectoM_1\\ProyectoM_1.Servidor\\Clases\\VehiculoXSucursal.cs",
+              "RelativeDocumentMoniker": "ProyectoM_1.Servidor\\Clases\\VehiculoXSucursal.cs",
+              "ToolTip": "C:\\Users\\nelso\\source\\repos\\ProyectoM_1\\ProyectoM_1.Servidor\\Clases\\VehiculoXSucursal.cs",
+              "RelativeToolTip": "ProyectoM_1.Servidor\\Clases\\VehiculoXSucursal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T03:10:39.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Vehiculo.cs",
+              "DocumentMoniker": "C:\\Users\\nelso\\source\\repos\\ProyectoM_1\\ProyectoM_1.Servidor\\Clases\\Vehiculo.cs",
+              "RelativeDocumentMoniker": "ProyectoM_1.Servidor\\Clases\\Vehiculo.cs",
+              "ToolTip": "C:\\Users\\nelso\\source\\repos\\ProyectoM_1\\ProyectoM_1.Servidor\\Clases\\Vehiculo.cs",
+              "RelativeToolTip": "ProyectoM_1.Servidor\\Clases\\Vehiculo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T03:10:36.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Sucursal.cs",
+              "DocumentMoniker": "C:\\Users\\nelso\\source\\repos\\ProyectoM_1\\ProyectoM_1.Servidor\\Clases\\Sucursal.cs",
+              "RelativeDocumentMoniker": "ProyectoM_1.Servidor\\Clases\\Sucursal.cs",
+              "ToolTip": "C:\\Users\\nelso\\source\\repos\\ProyectoM_1\\ProyectoM_1.Servidor\\Clases\\Sucursal.cs",
+              "RelativeToolTip": "ProyectoM_1.Servidor\\Clases\\Sucursal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T03:10:32.457Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Protocolo.cs",
+              "DocumentMoniker": "C:\\Users\\nelso\\source\\repos\\ProyectoM_1\\ProyectoM_1.Servidor\\Clases\\Protocolo.cs",
+              "RelativeDocumentMoniker": "ProyectoM_1.Servidor\\Clases\\Protocolo.cs",
+              "ToolTip": "C:\\Users\\nelso\\source\\repos\\ProyectoM_1\\ProyectoM_1.Servidor\\Clases\\Protocolo.cs",
+              "RelativeToolTip": "ProyectoM_1.Servidor\\Clases\\Protocolo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T03:10:30.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Persona.cs",
+              "DocumentMoniker": "C:\\Users\\nelso\\source\\repos\\ProyectoM_1\\ProyectoM_1.Servidor\\Clases\\Persona.cs",
+              "RelativeDocumentMoniker": "ProyectoM_1.Servidor\\Clases\\Persona.cs",
+              "ToolTip": "C:\\Users\\nelso\\source\\repos\\ProyectoM_1\\ProyectoM_1.Servidor\\Clases\\Persona.cs",
+              "RelativeToolTip": "ProyectoM_1.Servidor\\Clases\\Persona.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T03:10:28.599Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

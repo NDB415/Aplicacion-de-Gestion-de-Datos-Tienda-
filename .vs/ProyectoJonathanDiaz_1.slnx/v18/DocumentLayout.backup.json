@@ -1,0 +1,179 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nelso\\source\\repos\\ProyectoM_1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6EF7C674-9142-BEF4-6300-FE77C54DAE6A}|ProyectoM_1\\ProyectoJonathanDiaz_1.csproj|c:\\users\\nelso\\source\\repos\\proyectom_1\\proyectom_1\\clases\\vehiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EF7C674-9142-BEF4-6300-FE77C54DAE6A}|ProyectoM_1\\ProyectoJonathanDiaz_1.csproj|solutionrelative:proyectom_1\\clases\\vehiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EF7C674-9142-BEF4-6300-FE77C54DAE6A}|ProyectoM_1\\ProyectoJonathanDiaz_1.csproj|c:\\users\\nelso\\source\\repos\\proyectom_1\\proyectom_1\\clases\\sucursal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EF7C674-9142-BEF4-6300-FE77C54DAE6A}|ProyectoM_1\\ProyectoJonathanDiaz_1.csproj|solutionrelative:proyectom_1\\clases\\sucursal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EF7C674-9142-BEF4-6300-FE77C54DAE6A}|ProyectoM_1\\ProyectoJonathanDiaz_1.csproj|c:\\users\\nelso\\source\\repos\\proyectom_1\\proyectom_1\\clases\\protocolo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EF7C674-9142-BEF4-6300-FE77C54DAE6A}|ProyectoM_1\\ProyectoJonathanDiaz_1.csproj|solutionrelative:proyectom_1\\clases\\protocolo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EF7C674-9142-BEF4-6300-FE77C54DAE6A}|ProyectoM_1\\ProyectoJonathanDiaz_1.csproj|c:\\users\\nelso\\source\\repos\\proyectom_1\\proyectom_1\\clases\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EF7C674-9142-BEF4-6300-FE77C54DAE6A}|ProyectoM_1\\ProyectoJonathanDiaz_1.csproj|solutionrelative:proyectom_1\\clases\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EF7C674-9142-BEF4-6300-FE77C54DAE6A}|ProyectoM_1\\ProyectoJonathanDiaz_1.csproj|c:\\users\\nelso\\source\\repos\\proyectom_1\\proyectom_1\\clases\\datossistema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EF7C674-9142-BEF4-6300-FE77C54DAE6A}|ProyectoM_1\\ProyectoJonathanDiaz_1.csproj|solutionrelative:proyectom_1\\clases\\datossistema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EF7C674-9142-BEF4-6300-FE77C54DAE6A}|ProyectoM_1\\ProyectoJonathanDiaz_1.csproj|c:\\users\\nelso\\source\\repos\\proyectom_1\\proyectom_1\\clases\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EF7C674-9142-BEF4-6300-FE77C54DAE6A}|ProyectoM_1\\ProyectoJonathanDiaz_1.csproj|solutionrelative:proyectom_1\\clases\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EF7C674-9142-BEF4-6300-FE77C54DAE6A}|ProyectoM_1\\ProyectoJonathanDiaz_1.csproj|c:\\users\\nelso\\source\\repos\\proyectom_1\\proyectom_1\\clases\\categoriavehiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EF7C674-9142-BEF4-6300-FE77C54DAE6A}|ProyectoM_1\\ProyectoJonathanDiaz_1.csproj|solutionrelative:proyectom_1\\clases\\categoriavehiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:16:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:18:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:19:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:20:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{809f6ff3-8092-454a-8003-6d4091f9b5bb}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:14:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:17:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Vehiculo.cs",
+              "DocumentMoniker": "C:\\Users\\nelso\\source\\repos\\ProyectoM_1\\ProyectoM_1\\Clases\\Vehiculo.cs",
+              "RelativeDocumentMoniker": "ProyectoM_1\\Clases\\Vehiculo.cs",
+              "ToolTip": "C:\\Users\\nelso\\source\\repos\\ProyectoM_1\\ProyectoM_1\\Clases\\Vehiculo.cs",
+              "RelativeToolTip": "ProyectoM_1\\Clases\\Vehiculo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T03:07:47.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Sucursal.cs",
+              "DocumentMoniker": "C:\\Users\\nelso\\source\\repos\\ProyectoM_1\\ProyectoM_1\\Clases\\Sucursal.cs",
+              "RelativeDocumentMoniker": "ProyectoM_1\\Clases\\Sucursal.cs",
+              "ToolTip": "C:\\Users\\nelso\\source\\repos\\ProyectoM_1\\ProyectoM_1\\Clases\\Sucursal.cs",
+              "RelativeToolTip": "ProyectoM_1\\Clases\\Sucursal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T03:07:45.111Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Protocolo.cs",
+              "DocumentMoniker": "C:\\Users\\nelso\\source\\repos\\ProyectoM_1\\ProyectoM_1\\Clases\\Protocolo.cs",
+              "RelativeDocumentMoniker": "ProyectoM_1\\Clases\\Protocolo.cs",
+              "ToolTip": "C:\\Users\\nelso\\source\\repos\\ProyectoM_1\\ProyectoM_1\\Clases\\Protocolo.cs",
+              "RelativeToolTip": "ProyectoM_1\\Clases\\Protocolo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T03:07:43.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Persona.cs",
+              "DocumentMoniker": "C:\\Users\\nelso\\source\\repos\\ProyectoM_1\\ProyectoM_1\\Clases\\Persona.cs",
+              "RelativeDocumentMoniker": "ProyectoM_1\\Clases\\Persona.cs",
+              "ToolTip": "C:\\Users\\nelso\\source\\repos\\ProyectoM_1\\ProyectoM_1\\Clases\\Persona.cs",
+              "RelativeToolTip": "ProyectoM_1\\Clases\\Persona.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T03:07:41.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DatosSistema.cs",
+              "DocumentMoniker": "C:\\Users\\nelso\\source\\repos\\ProyectoM_1\\ProyectoM_1\\Clases\\DatosSistema.cs",
+              "RelativeDocumentMoniker": "ProyectoM_1\\Clases\\DatosSistema.cs",
+              "ToolTip": "C:\\Users\\nelso\\source\\repos\\ProyectoM_1\\ProyectoM_1\\Clases\\DatosSistema.cs",
+              "RelativeToolTip": "ProyectoM_1\\Clases\\DatosSistema.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T03:07:38.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\nelso\\source\\repos\\ProyectoM_1\\ProyectoM_1\\Clases\\Cliente.cs",
+              "RelativeDocumentMoniker": "ProyectoM_1\\Clases\\Cliente.cs",
+              "ToolTip": "C:\\Users\\nelso\\source\\repos\\ProyectoM_1\\ProyectoM_1\\Clases\\Cliente.cs",
+              "RelativeToolTip": "ProyectoM_1\\Clases\\Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T03:07:36.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CategoriaVehiculo.cs",
+              "DocumentMoniker": "C:\\Users\\nelso\\source\\repos\\ProyectoM_1\\ProyectoM_1\\Clases\\CategoriaVehiculo.cs",
+              "RelativeDocumentMoniker": "ProyectoM_1\\Clases\\CategoriaVehiculo.cs",
+              "ToolTip": "C:\\Users\\nelso\\source\\repos\\ProyectoM_1\\ProyectoM_1\\Clases\\CategoriaVehiculo.cs",
+              "RelativeToolTip": "ProyectoM_1\\Clases\\CategoriaVehiculo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T03:07:27.866Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
